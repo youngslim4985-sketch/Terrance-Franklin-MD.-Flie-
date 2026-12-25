@@ -1,62 +1,68 @@
-# 🧠 T&F OPERATING SYSTEM
-**Unified AI · Infrastructure · Security · Automation System**
-_Owned & engineered by Terrance Anthony Franklin — Founder/CEO, T&F Investments & Holdings LLC_
+# T&F Operating System | v2.0
 
----
+**AI systems · Infrastructure · Cybersecurity · Automation · Product engineering**
 
-## 📦 Active Modules
+Terrance Anthony Franklin — Founder, T&F Investments and Holdings LLC
+Engineering and automation services brand: **T&F Automate**
+Documentation edition: December 2026 | Foundation and commercialization phase
 
-| Module | Description | Status | Link |
-|---|---|---|---|
-| Front Desk AI | AI receptionist platform for businesses | 🟢 Active | [repo](#) |
-| The Ledger | Music contract intelligence & revenue analysis | 🟢 Active | [repo](#) |
-| T&F Automate | Business automation / workflow engine | 🟡 In Progress | [repo](#) |
-| Document Intelligence Node (MD File Repo) | Structured document + data processing | 🟢 Active | [repo](#) |
-| CI/CD Infrastructure Systems | Deployment & runtime tooling | 🟡 In Progress | [repo](#) |
+> A system is not complete when it works — it is complete when it can explain itself.
 
----
+## Mission
 
-## 🧩 System Overview
+Build useful, accountable software systems that turn business processes, documents and data into actionable intelligence. T&F Operating System is the organizing framework for the company's independent products, research projects, engineering standards and services. It is not a single installed operating system or a claim that all modules already share a production runtime.
 
-This organization functions as a modular operating system for:
-- AI-driven automation
-- Infrastructure orchestration
-- Cybersecurity systems
-- Document + knowledge processing
+## Featured work
 
----
+| Module | Focus | Current maturity |
+| --- | --- | --- |
+| [Front-Desk-AI v2.1](https://github.com/youngslim4985-sketch/Front-Desk-AIv2.1) | AI receptionist, appointments, customer records and tenant-aware APIs | Application development; release validation outstanding |
+| [The Ledger v2](https://github.com/youngslim4985-sketch/The-Ledgerv2) | AI-assisted contract and revenue intelligence for creators | Documented application and demo; modernization ongoing |
+| [The Ledger — IBM Bob](https://github.com/youngslim4985-sketch/The-Ledger-IBM-Bob/tree/integration/ledger-unified) | AI-assisted modernization, PDF extraction and validation | Implementation and local tests documented; further review required |
+| [PropOS v2](https://github.com/youngslim4985-sketch/PropOSv2) | Property operations and AI-assisted workflows | Prototype / active development |
+| [T&F Standard Kit](https://github.com/youngslim4985-sketch/tf-standard-kit) | Developer governance, documentation and scaffolding | Working source components; packaging and validation ongoing |
+| [PPLGuard AI](https://github.com/youngslim4985-sketch/PPLGuard-AI-LSASS-Threat-Detection-Pipeline) | Defensive endpoint detection and DevSecOps | Research / development |
+| [Wazuh SOC Lab](https://github.com/youngslim4985-sketch/wazuh-soc-lab) | Security monitoring, detection engineering and incident response | Learning lab |
 
-## ⚙️ System Architecture
+Additional modules and expansion projects are cataloged in [PORTFOLIO.md](PORTFOLIO.md).
 
-**🧠 AI Core Layer** — Intelligence + agent systems
-**⚙️ Infrastructure Layer** — CI/CD, deployment, runtime systems
-**🔐 Security / Ledger Layer** — Audit logs, monitoring, anomaly detection
-**🕹️ Orchestration Layer** — Workflow routing and execution control
-**📓 Knowledge Layer** — Structured document + data processing nodes
-**🧪 Experimentation Layer** — R&D, prototypes, system testing
+## System layers
 
----
+| Layer | Responsibility |
+| --- | --- |
+| AI Core | Agent workflows, model integration and assisted analysis |
+| Infrastructure | APIs, databases, deployment, CI/CD and runtime operations |
+| Security / Ledger | Access control, auditability, detection and risk management |
+| Orchestration | Business workflow routing, approvals and execution |
+| Knowledge | Documents, structured data, retrieval and engineering documentation |
+| Experimentation | Controlled research, prototypes and future product exploration |
 
-## 📡 System State
+## Documentation
 
-- 🟢 Core Systems: **ACTIVE**
-- 🟡 Integration Layer: **IN PROGRESS**
-- 🟣 Experimental Layer: **ITERATING**
+| Document | Purpose |
+| --- | --- |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | System boundaries, layer map and reference architecture |
+| [PORTFOLIO.md](PORTFOLIO.md) | Projects, evidence, maturity and demo links |
+| [SECURITY.md](SECURITY.md) | Security baseline, release gates and responsible disclosure |
+| [ROADMAP.md](ROADMAP.md) | Phased 2027–2031 strategy and decision gates |
+| [SKILLS.md](SKILLS.md) | Technical capabilities and evidence of practice |
+| [ACHIEVEMENTS.md](ACHIEVEMENTS.md) | Documented outcomes, education and verification boundaries |
+| [SERVICES.md](SERVICES.md) | T&F Automate service offerings and engagement model |
 
----
+## Engineering rules
 
-## 🧠 Design Rules
-1. Every repo must belong to a layer
-2. No isolated projects — everything is a module
-3. All systems must be observable
-4. Failure states must be defined
+1. Every repository belongs to an architectural layer.
+2. No isolated projects — everything is a module with a purpose and boundary.
+3. Systems must be observable.
+4. Failure states must be defined.
+5. Security and privacy are design requirements, not late-stage additions.
+6. Claims must be backed by evidence; demos are not production guarantees.
+7. Automation of consequential actions requires appropriate authority and human oversight.
 
----
+## Connect
 
-## 🧬 Philosophy
-> "A system is not complete when it works — it is complete when it can explain itself."
+- [GitHub](https://github.com/youngslim4985-sketch)
+- [LinkedIn](https://www.linkedin.com/in/terrance-franklin-a4126a104)
+- [Portfolio website](https://intelligent-leap-forward.lovable.app/)
 
----
-
-## 📬 Entry Point
-Start here → [AI Core Layer](#) → [Orchestration Layer](#) → [Infrastructure Layer](#)
+**Evidence boundary:** this edition reflects a source/documentation review on December 25, 2026, supplemented by founder-reported plans. It is not a live infrastructure audit, independent certification or verification of revenue, customer counts or deployment health.
